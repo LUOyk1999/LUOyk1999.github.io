@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Assistant Professor at Nanjing University
+subtitle: Assistant Professor (PhD Advisor) at Nanjing University
 
 profile:
   align: right
