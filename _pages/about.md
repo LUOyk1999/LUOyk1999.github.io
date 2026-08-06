@@ -23,7 +23,7 @@ social: true  # includes social icons at the bottom of the page
 <!-- [[OpenReview](https://openreview.net/profile?id=~Yuankai_Luo2)]  -->
 <!-- [[CV](https://luoyk1999.github.io/assets/pdf/CV_Yuankai.pdf)] -->
 
-I am currently an Assistant Professor at the [School of Artificial Intelligence](https://ai.nju.edu.cn/), Nanjing University (NJU). I received my Ph.D. degree from the School of Computer Science and Engineering at Beihang University, where I was supervised by [Prof. Lei Shi](https://leishidata.com/) and jointly trained at The Hong Kong Polytechnic University under the supervision of [Prof. Xiao-Ming Wu](https://www4.comp.polyu.edu.hk/~csxmwu/). Before that, I did research supervised by [Veronika Thost](https://scholar.google.com/citations?user=TyScgJ0AAAAJ/).
+I am currently an Assistant Professor at the [School of Artificial Intelligence](https://ai.nju.edu.cn/), Nanjing University (NJU). I received my PhD degree from the School of Computer Science and Engineering at Beihang University, where I was supervised by [Prof. Lei Shi](https://leishidata.com/) and jointly trained at The Hong Kong Polytechnic University under the supervision of [Prof. Xiao-Ming Wu](https://www4.comp.polyu.edu.hk/~csxmwu/). Before that, I did research supervised by [Veronika Thost](https://scholar.google.com/citations?user=TyScgJ0AAAAJ/).
 
 My research asks a central question: **how can we make models for complex structured data simpler, more efficient, and more reliable?** Driven by the philosophy of "Simplicity," my work has evolved from efficient structural representation and architecture optimization toward real-world embodied intelligence, where lightweight deployment is essential.
 
