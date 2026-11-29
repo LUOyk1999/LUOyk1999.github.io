@@ -27,13 +27,13 @@ I am currently an Assistant Professor at the [School of Artificial Intelligence]
 
 My research asks a central question: **how can we make models for complex structured data simpler, more efficient, and more reliable?** Driven by the philosophy of "Simplicity," my work has evolved from efficient structural representation and architecture optimization toward real-world embodied intelligence, where lightweight deployment is essential.
 
-**1. Embodied Intelligence: Lightweight On-Device Deployment**
+**1. Lightweight Architectures for Embodied Intelligence**
 
-- **VLA / VLN**: our primary focus is building lightweight and scalable embodied agents for robotic manipulation and navigation. **SimVLA** provides a streamlined VLA baseline by decoupling perception from control and using a standard training recipe [[arxiv 2026](https://arxiv.org/abs/2602.18224)]. **CORAL** extends this foundation to scalable multi-task deployment through lightweight, parameter-isolated LoRA experts and dynamic instruction-based routing, with minimal storage cost and zero additional inference overhead [[IROS 2026](https://arxiv.org/abs/2603.09298)].
+- **Lightweight vision-language-action models.** In **SimVLA**, we pair a vision-language backbone with a small action head to isolate what drives manipulation performance. Data shuffling, action normalization, and learning rate had some of the largest effects in our ablations [[NeurIPS 2026](https://openreview.net/forum?id=VMuUVQecnd)]. **[SimVLA 2.0](https://github.com/LUOyk1999/SimVLA2/blob/main/SimVLA_2.pdf)** learns instruction embeddings directly from robot demonstrations for recurring tasks, without language pretraining. **CORAL** scales to multiple tasks by routing each instruction to a lightweight LoRA expert [[IROS 2026](https://arxiv.org/abs/2603.09298)].
 
-- **Generation-Aware On-Device Detection and Segmentation**: develop unified models that combine visual generation with perception to better handle rare and challenging corner cases. 
+- **Agent architectures for embodied intelligence.** We study how agents turn language instructions into closed-loop control by combining high-level planning with reusable sensing and control skills. In aerial navigation, for example, an agent can call a tool to estimate distance, command a maneuver, and use the measured outcome to decide what to do next.
 
-- **Multimodal Reasoning and Real-Time Video Understanding**: study efficient multimodal reasoning over continuous video streams from surveillance cameras, drones, and embodied agents. Our goal is to enable real-time understanding of evolving scenes, events, and agent interactions.
+- **Visual understanding for embodied agents.** We study how lightweight agents can interpret their surroundings and identify what matters for a given task. One study examines whether a model can locate an object described in language and interpret an event involving that object in an aerial image.
 
 
 **2. Efficient Structural Representation and Architecture Optimization**
